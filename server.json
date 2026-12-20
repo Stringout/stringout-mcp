@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stringout/stringout",
+  "title": "Stringout",
+  "description": "Search video footage, pull quotes from transcripts, and assemble editable rough cuts.",
+  "repository": {
+    "url": "https://github.com/Stringout/stringout-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"],
+      "src": "https://stringout.com/brand/stringout-icon-square.png"
+    }
+  ],
+  "version": "26.12.20",
+  "websiteUrl": "https://stringout.com/assistants",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.stringout.com/mcp"
+    }
+  ]
+}
